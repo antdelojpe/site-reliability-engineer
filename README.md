@@ -2,6 +2,10 @@
 
 > Parte dos meus estudos em plataformas, confiabilidade e IA. Veja o [índice completo](https://github.com/antdelojpe).
 
+## Posição na trilha
+
+**Trilha 3 de 6.** Pré-requisitos: [Software Engineering](https://github.com/antdelojpe/software-engineering) e [DevOps](https://github.com/antdelojpe/devops). Próxima: [Platform Engineering](https://github.com/antdelojpe/platform-engineering).
+
 ## Objetivo
 
 Manter serviços confiáveis com decisões baseadas em dados.
