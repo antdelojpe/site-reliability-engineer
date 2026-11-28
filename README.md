@@ -4,7 +4,7 @@
 
 ## Posição na trilha
 
-**Trilha 3 de 6.** Pré-requisitos: [Software Engineering](https://github.com/antdelojpe/software-engineering) e [DevOps](https://github.com/antdelojpe/devops). Próxima: [Platform Engineering](https://github.com/antdelojpe/platform-engineering).
+**Trilha 2 de 6.** Pré-requisito: [DevOps](https://github.com/antdelojpe/devops). Próxima: [Software Engineering](https://github.com/antdelojpe/software-engineering).
 
 ## Objetivo
 
